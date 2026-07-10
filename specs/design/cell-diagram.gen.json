@@ -1,0 +1,33 @@
+{
+  "id": "project",
+  "name": "p13",
+  "modelVersion": "0.2.0",
+  "components": [
+    {
+      "id": "greeting-api",
+      "label": "greeting-api",
+      "version": "0.1.0",
+      "type": "service",
+      "buildPack": "Go",
+      "services": {
+        "greeting-api:api": {
+          "id": "greeting-api:api",
+          "label": "API",
+          "type": "HTTP",
+          "dependencyIds": [],
+          "deploymentMetadata": {
+            "gateways": {
+              "internet": {
+                "isExposed": true
+              },
+              "intranet": {
+                "isExposed": false
+              }
+            }
+          }
+        }
+      },
+      "connections": []
+    }
+  ]
+}
