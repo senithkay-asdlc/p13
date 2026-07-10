@@ -1,0 +1,12 @@
+{
+  "name": "greeting-api",
+  "type": "service",
+  "version": "0.1.0",
+  "language": "Go",
+  "buildpack": "docker",
+  "appPath": "greeting-api",
+  "entrypoint": "deployment/service",
+  "exposure": "internet",
+  "dependencies": [],
+  "description": "Minimal stateless HTTP API returning a greeting message, optionally customized by a query-parameter name, plus a liveness health endpoint. Owns no persistence and no other components. Does not implement authentication, authorization, or any data storage."
+}
